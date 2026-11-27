@@ -452,7 +452,8 @@
       "timeline": "Сроки",
       "method": "Удобный канал",
       "name": "Ваше имя",
-      "company": "Компания"
+      "company": "Компания",
+      "source": "Как вы меня нашли?"
     },
     "messagePlaceholder": "Что должно делать, для кого, ссылки или примеры, которые нравятся…",
     "options": {
@@ -483,6 +484,14 @@
         "telegram": "Telegram",
         "whatsapp": "WhatsApp",
         "phone": "Звонок"
+      },
+      "source": {
+        "search": "Google / поиск",
+        "ai": "ChatGPT или другой AI",
+        "linkedin": "LinkedIn",
+        "github": "GitHub",
+        "referral": "Рекомендация",
+        "other": "Другое"
       }
     },
     "contactLabel": {

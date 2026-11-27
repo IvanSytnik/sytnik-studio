@@ -1,9 +1,9 @@
 import { z } from "zod";
 
-import { BUDGETS, CONTACT_METHODS, NEEDS, TIMELINES } from "./options";
+import { BUDGETS, CONTACT_METHODS, NEEDS, SOURCES, TIMELINES } from "./options";
 
-export { BUDGETS, CONTACT_METHODS, NEEDS, TIMELINES };
-export type { ContactMethod, Need } from "./options";
+export { BUDGETS, CONTACT_METHODS, NEEDS, SOURCES, TIMELINES };
+export type { ContactMethod, Need, Source } from "./options";
 
 /**
  * Contact form contract, used by the Server Action. The form imports only
@@ -23,6 +23,7 @@ export const contactSchema = z
     method: z.enum(CONTACT_METHODS),
     contact: z.string().trim().max(254),
     company: z.string().trim().max(160, "company"),
+    source: z.enum(SOURCES).optional(),
   })
   .superRefine((v, ctx) => {
     if (v.needs.length === 0 && v.message.length < 10) {
@@ -61,6 +62,7 @@ export type ContactValues = Partial<Record<ContactField, string>> & {
   budget?: string;
   timeline?: string;
   method?: string;
+  source?: string;
 };
 
 export type ContactState =

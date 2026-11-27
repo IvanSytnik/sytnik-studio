@@ -452,7 +452,8 @@
       "timeline": "Timeline",
       "method": "Preferred channel",
       "name": "Your name",
-      "company": "Company"
+      "company": "Company",
+      "source": "How did you find me?"
     },
     "messagePlaceholder": "What should it do, who is it for, any links or examples you like…",
     "options": {
@@ -483,6 +484,14 @@
         "telegram": "Telegram",
         "whatsapp": "WhatsApp",
         "phone": "Phone call"
+      },
+      "source": {
+        "search": "Google / search",
+        "ai": "ChatGPT or another AI",
+        "linkedin": "LinkedIn",
+        "github": "GitHub",
+        "referral": "Recommendation",
+        "other": "Other"
       }
     },
     "contactLabel": {

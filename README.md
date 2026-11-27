@@ -182,7 +182,7 @@ The middleware reads Vercel's `x-vercel-ip-country` header to send first-time vi
 
 ## Development log
 
-The pack-by-pack history ("Current state — Pack …") and the "Verifying Pack #2" checklist are in [`docs/DEVELOPMENT_LOG.md`](docs/DEVELOPMENT_LOG.md). The plan and audits are in [`docs/ROADMAP.md`](docs/ROADMAP.md) and [`docs/STATUS.md`](docs/STATUS.md).
+The pack-by-pack history ("Current state — Pack …") and the "Verifying Pack #2" checklist are in [`docs/DEVELOPMENT_LOG.md`](docs/DEVELOPMENT_LOG.md). The plan and audits are in [`docs/ROADMAP.md`](docs/ROADMAP.md) and [`docs/STATUS.md`](docs/STATUS.md). Positioning, audiences and next marketing steps are in [`docs/MARKETING_STRATEGY.md`](docs/MARKETING_STRATEGY.md).
 
 ## License
 

@@ -22,6 +22,19 @@ export const BUDGETS = [
   "unknown",
 ] as const;
 export const TIMELINES = ["asap", "1to3m", "flexible"] as const;
+/**
+ * "How did you find me?" — optional, self-reported. The only lead-source
+ * signal that works without cookies or tracking, so it shows which
+ * marketing channel actually brings briefs.
+ */
+export const SOURCES = [
+  "search",
+  "ai",
+  "linkedin",
+  "github",
+  "referral",
+  "other",
+] as const;
 export const CONTACT_METHODS = [
   "email",
   "telegram",
@@ -31,3 +44,4 @@ export const CONTACT_METHODS = [
 
 export type Need = (typeof NEEDS)[number];
 export type ContactMethod = (typeof CONTACT_METHODS)[number];
+export type Source = (typeof SOURCES)[number];

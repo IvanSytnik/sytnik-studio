@@ -149,6 +149,7 @@ export async function CaseStudy({ project }: Props) {
             </p>
             <Link
               href="/#contact"
+              data-cta="case-study"
               className={buttonVariants({
                 variant: "accent",
                 size: "lg",

@@ -11,6 +11,7 @@ import { Analytics } from "@vercel/analytics/react";
 import type { ReactNode } from "react";
 
 import { routing } from "@/i18n/routing";
+import { ConversionEvents } from "@/components/analytics/conversion-events";
 import { ThemeProvider } from "@/components/providers/theme-provider";
 import { SiteHeader } from "@/components/layout/site-header";
 import { SiteFooter } from "@/components/layout/site-footer";
@@ -148,6 +149,7 @@ export default async function LocaleLayout({
           </NextIntlClientProvider>
         </ThemeProvider>
         <Analytics />
+        <ConversionEvents />
       </body>
     </html>
   );

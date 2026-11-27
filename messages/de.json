@@ -452,7 +452,8 @@
       "timeline": "Zeitrahmen",
       "method": "Bevorzugter Kanal",
       "name": "Ihr Name",
-      "company": "Unternehmen"
+      "company": "Unternehmen",
+      "source": "Wie haben Sie mich gefunden?"
     },
     "messagePlaceholder": "Was soll es können, für wen ist es, Links oder Beispiele, die Ihnen gefallen …",
     "options": {
@@ -483,6 +484,14 @@
         "telegram": "Telegram",
         "whatsapp": "WhatsApp",
         "phone": "Anruf"
+      },
+      "source": {
+        "search": "Google / Suche",
+        "ai": "ChatGPT oder andere KI",
+        "linkedin": "LinkedIn",
+        "github": "GitHub",
+        "referral": "Empfehlung",
+        "other": "Sonstiges"
       }
     },
     "contactLabel": {
