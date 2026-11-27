@@ -17,15 +17,14 @@
   },
   "hero": {
     "availability": "Offen für Projekte · Antwort in 1 Werktag",
-    "title": "Produktionsreife Websysteme, individuelle CRMs und KI-Funktionen – end-to-end entwickelt.",
-    "subtitle": "Ich bin Ivan, unabhängiger Full-Stack-Engineer und arbeite remote in ganz Europa. Ich bringe Produkte von der Datenbankarchitektur bis zum Deployment – ohne Agentur-Overhead, ohne Account-Manager, mit direkter wöchentlicher Lieferung.",
+    "title": "Web-Apps, Buchungssysteme und KI-Automatisierung – end-to-end entwickelt, zum Festpreis.",
+    "subtitle": "Ich bin Ivan, unabhängiger Full-Stack-Engineer und arbeite remote in ganz Europa. Ich baue das Ganze – Datenbank, Oberfläche, KI und Hosting – mit kontrollierten Kosten ab dem ersten Angebot. Kein Agentur-Overhead: Sie sprechen direkt mit dem Entwickler und sehen jede Woche Fortschritt.",
     "ctaPrimary": "Projekt starten",
     "ctaSecondary": "Meine Arbeiten",
     "stats": {
       "projects": "{count, plural, one {ausgewähltes Projekt} other {ausgewählte Projekte}}",
       "live": "{count, plural, one {Produkt live} other {Produkte live}}",
-      "languages": "{count, plural, one {Sprache, in der ich entwickle} other {Sprachen, in denen ich entwickle}}",
-      "languagesHint": "DE, EN, UK, RU"
+      "ai": "{count, plural, one {Produkt mit KI} other {Produkte mit KI}}"
     },
     "orDirect": "oder direkt schreiben:"
   },
@@ -97,8 +96,8 @@
     "items": {
       "restaurant-crm": {
         "title": "Restaurant-CRM & Buchungsplattform",
-        "summary": "Buchungssystem und CRM, täglich im Einsatz in einem Restaurant in Graz.",
-        "result": "Täglich im Einsatz und ersetzt den kostenpflichtigen Buchungsdienst: Gäste reservieren online, das Team steuert den Tag über einen Bildschirm.",
+        "summary": "Reservierungen, Live-Tischplan, Speisekarte und Website in einem System – jetzt im Launch beim Kalina Café in Graz.",
+        "result": "Im Launch beim Kalina Café in Graz und ersetzt dort eine kostenpflichtige Buchungsplattform. Die Live-Demo zeigt dasselbe Produkt mit erfundenen Daten.",
         "role": "Alleiniger Entwickler und Product Owner",
         "context": "Ein kleines Restaurant mit fünf Tischen brauchte Online-Reservierungen, eine selbst pflegbare Speisekarte und einen Ort für die Gästeverwaltung – ohne monatliche SaaS-Gebühr und ohne Gästedaten an Dritte weiterzugeben.",
         "problem": "Das Restaurant zahlte monatlich für ein fremdes Buchungstool, das nicht zu den eigenen Abläufen passte, und die Gästedaten lagen auf der Plattform eines Anbieters.",
@@ -200,6 +199,39 @@
       "shopsmart-ai": {
         "title": "ShopSmart AI",
         "summary": "Budgetsichere Einkaufslisten für österreichische Supermärkte: Die KI wählt die Produkte, der Server berechnet die Preise aus einem echten Katalog – die Summe überschreitet nie Ihr Budget."
+      },
+      "huntpilot": {
+        "title": "HuntPilot – KI-Radar für Chancen",
+        "summary": "Beobachtet Jobbörsen und Freelance-Marktplätze, bewertet jede neue Ausschreibung anhand Ihres Profils und entwirft die Antwort. Sie prüfen nur noch und klicken auf Senden.",
+        "result": "In der persönlichen Beta und für meine eigene Suche im Einsatz; als SaaS angelegt. Läuft mit jedem LLM-Anbieter, auch mit einem lokalen Modell.",
+        "role": "Solo – Produkt, Backend, KI und UX",
+        "context": "Gute Ausschreibungen sind nach wenigen Stunden weg, und ein Dutzend Seiten täglich von Hand zu prüfen dauert länger als die Bewerbung selbst. Das meiste passt ohnehin nicht.",
+        "problem": "Jede Ausschreibung durch ein LLM zu schicken ist langsam und teuer, kostenlose Kontingente stoßen schnell an Rate-Limits, und automatische Antworten gefährden das Konto und den eigenen Ruf.",
+        "built": [
+          "Radare für Jobbörsen, Freelance-Marktplätze und Kleinanzeigen, die nach Zeitplan scannen und die besten Treffer an Telegram und ein Web-Dashboard schicken.",
+          "Eine Bewertung für jede Ausschreibung mit Begründung: Tech-Stack, Seniorität, Standort und Visum, Vergütung und bei Freelance-Projekten die Qualität des Auftraggebers.",
+          "Auf Knopfdruck ein versandfertiges Paket: Angebot oder Anschreiben, ein auf die Stelle zugeschnittener Lebenslauf als DOCX und PDF sowie Antworten auf Screening-Fragen.",
+          "Einrichtung ohne Terminal: ein macOS-Starter per Doppelklick und eine Einstellungsseite für KI-Anbieter, Lebenslauf-Import, Telegram und Browser-Login."
+        ],
+        "highlights": [
+          "Human in the loop als Prinzip: Das Formular wird im eigenen Browser ausgefüllt und der Senden-Button markiert – abgeschickt wird nie automatisch.",
+          "Pre-Score-Gate: Ein kostenloser deterministischer Filter sortiert zuerst vor, nur die besten Treffer pro Scan gehen an das LLM – so bleiben die Token-Kosten planbar.",
+          "Eigener API-Schlüssel: Gemini, Claude, OpenAI-kompatible APIs oder ein lokales Ollama-Modell, mit gemeinsamem Rate-Limiter, Retry-After-Behandlung und Ausweichmodell bei 429/503.",
+          "Eine Statusseite mit LLM-Anfragen, Token-Kosten pro Tag gegenüber einem Tagesbudget und dem Zustand jedes Parsers.",
+          "232 Tests auf aufgezeichneten Fixtures ohne Netzwerk; Docker-Setup für den 24/7-Betrieb."
+        ]
+      },
+      "gencluster": {
+        "title": "GenCluster AI – Assistent für Ahnenforschung",
+        "summary": "Erstellt einen Stammbaum aus einer GEDCOM-Datei oder einer frei erzählten Familiengeschichte, gruppiert Archiveinträge nach Ort und Zeit auf einer historischen Karte und lässt Claude Migrationshypothesen vorschlagen, die Sie mit einem Klick annehmen oder verwerfen."
+      },
+      "ai-web-parser": {
+        "title": "AI Web Parser",
+        "summary": "Claude schreibt ein Extraktionsszenario einmal über MCP; danach läuft es in einem echten Browser ohne KI-Aufrufe – kostenlos, schnell und reproduzierbar. Ändert sich eine Website, repariert dieselbe KI das Szenario. Apps nutzen es über ein SDK und eine REST-API."
+      },
+      "trend-forge": {
+        "title": "Trend Forge – Analyse des Spielemarkts",
+        "summary": "Verfolgt die Roblox-Spielecharts, findet Nischen mit ungedeckter Nachfrage, bewertet jede Chance mit nachvollziehbarer Aufschlüsselung und macht aus der besten ein spielbares Spielprojekt. Ein kompletter KI-Durchlauf kostet je nach Modell 1,5 bis 36 Cent."
       }
     }
   },
@@ -289,17 +321,17 @@
       "ai-integrations": {
         "label": "KI-Integrationen",
         "timeline": "2–6 Wochen",
-        "pitch": "Bildgenerierung, Assistenten oder smarte Empfehlungen für Ihr Produkt – mit kontrollierten Kosten.",
+        "pitch": "KI-Assistenten, Dokumentenverarbeitung oder smartes Monitoring für Ihr Produkt – mit kontrollierten Kosten.",
         "includes": [
-          "Modelle von OpenAI, Anthropic oder Replicate",
-          "Kontingente, Caching und Missbrauchsschutz",
+          "Claude, OpenAI, Gemini oder lokale Modelle",
+          "Kontingente, Caching und ein festes Tagesbudget",
           "Klare Kosten pro Nutzer vor dem Launch"
         ]
       },
       "bots-automation": {
         "label": "Bots & Automatisierung",
         "timeline": "1–4 Wochen",
-        "pitch": "Telegram-Bots und Hintergrundprozesse, die benachrichtigen, verarbeiten und Routinearbeit automatisieren.",
+        "pitch": "Telegram-Bots und Hintergrundprozesse, die Websites und Datenquellen beobachten, benachrichtigen und Routinearbeit automatisieren.",
         "includes": [
           "Benachrichtigungen, Alerts und Berichte",
           "Geplante Jobs und Integrationen",
