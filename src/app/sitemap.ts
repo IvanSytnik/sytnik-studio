@@ -7,6 +7,7 @@ import { languageAlternates, localizedUrl } from "@/lib/urls";
 export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [
     { path: "/", priority: 1 },
+    { path: "/express", priority: 0.8 },
     ...getCaseStudySlugs().map((slug) => ({
       path: `/projects/${slug}`,
       priority: 0.7,

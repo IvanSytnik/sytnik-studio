@@ -28,6 +28,100 @@
     },
     "orDirect": "or message me directly:"
   },
+  "express": {
+    "eyebrow": "Express format",
+    "title": "Landing page in 1 day",
+    "lead": "A short call in the morning, a working page on your own domain by the evening. Fixed scope, fixed price — for when you need inquiries this week, not next month.",
+    "priceLabel": "fixed price",
+    "slots": "{count, plural, one {# slot} other {# slots}} a week",
+    "cta": "Book a slot",
+    "more": "Full details",
+    "back": "All services",
+    "timeline": {
+      "title": "How the day goes",
+      "timezone": "Times are Vienna time (CET).",
+      "steps": {
+        "call": {
+          "title": "Kick-off call · 30 min",
+          "text": "We agree on the goal, sections and style. You send the materials."
+        },
+        "preview": {
+          "title": "Preview link",
+          "text": "You see the first version on a private link — on your phone and desktop."
+        },
+        "edits": {
+          "title": "Your edits",
+          "text": "One round of changes, made the same day."
+        },
+        "live": {
+          "title": "Live on your domain",
+          "text": "Form, analytics and SEO are set up — the page starts collecting inquiries."
+        }
+      }
+    },
+    "included": {
+      "title": "Included",
+      "items": {
+        "page": "One page, up to 6 sections",
+        "language": "One language",
+        "mobile": "Mobile-first layout",
+        "form": "Contact form to your email and Telegram",
+        "seo": "Basic SEO and a link-preview (OG) image",
+        "analytics": "Analytics",
+        "deploy": "Deployment on your domain",
+        "edits": "One round of edits the same day"
+      }
+    },
+    "needed": {
+      "title": "Needed from you before we start",
+      "items": {
+        "prepayment": "50% prepayment — it books your slot",
+        "logo": "Your logo",
+        "texts": "Texts or bullet points for each section",
+        "photos": "Photos — or I pick stock or AI-generated images",
+        "domain": "Access to your domain (DNS)"
+      }
+    },
+    "excluded": {
+      "title": "Not included",
+      "items": {
+        "design": "Custom design from scratch",
+        "copywriting": "Copywriting from scratch",
+        "languages": "Extra languages (+{price} each)",
+        "cms": "A CMS to edit content yourself",
+        "booking": "Online booking or payments"
+      },
+      "regular": "Need any of this? Take the <link>turnkey landing page — 1–2 weeks</link>."
+    },
+    "faq": {
+      "title": "Questions about the 1-day format",
+      "items": {
+        "late": {
+          "q": "What if it isn't finished in one day?",
+          "a": "If the page isn't live by the end of the day through my fault, I finish it the next working day at no extra cost. That's why materials and domain access are needed before we start."
+        },
+        "extend": {
+          "q": "Can the page be extended later?",
+          "a": "Yes. It's regular code, not a page-builder template, so languages, sections, a CMS or booking can be added later. Extras are quoted separately; each extra language is {price}."
+        },
+        "ownership": {
+          "q": "Who owns the code and the domain?",
+          "a": "You do. The domain stays registered to you, the page runs on your account, and you get the full source code and all access."
+        },
+        "payment": {
+          "q": "How does payment work?",
+          "a": "50% upfront books the slot; the other 50% is due on launch day, once the page is live on your domain. I invoice in EUR as a registered sole proprietor."
+        }
+      }
+    },
+    "meta": {
+      "title": "Landing page in 1 day — {price} fixed price",
+      "description": "Express landing page: a 30-minute call at 10:00, live on your domain by 19:00. One page with up to 6 sections, a contact form to email and Telegram, SEO and analytics. Fixed price {price}.",
+      "ogEyebrow": "Express landing page · {price}",
+      "ogTitle": "Landing page in 1 day",
+      "ogDescription": "Call at 10:00 → live on your domain at 19:00. Fixed scope, fixed price."
+    }
+  },
   "theme": {
     "label": "Theme",
     "light": "Light",

@@ -6,6 +6,7 @@ import { SectionCta } from "@/components/contact/section-cta";
 
 import { AboutSection } from "@/features/about/about-section";
 import { ContactSection } from "@/features/contact/contact-section";
+import { ExpressOffer } from "@/features/express/express-offer";
 import { FaqSection } from "@/features/faq/faq-section";
 import { HeroSection } from "@/features/hero/hero-section";
 import { ProcessSection } from "@/features/process/process-section";
@@ -47,7 +48,8 @@ export default async function HomePage({
   const tm = await getTranslations("meta");
   const jsonLd = homeJsonLd(localizedUrl(locale, "/"), tm("description"));
 
-  // Order follows how a client decides: what do you do → proof → how we'd
+  // Order follows how a client decides: what do you do (plus the one
+  // fixed-price offer, for those who already know what they need) → proof → how we'd
   // work → who you are → doubts → contact. Short CTAs sit between blocks so
   // nobody has to reach the bottom to get in touch.
   return (
@@ -59,6 +61,7 @@ export default async function HomePage({
         }}
       />
       <HeroSection />
+      <ExpressOffer />
       <ServicesSection />
       <SectionCta variant="afterServices" />
       <ProjectsSection />
