@@ -383,7 +383,7 @@
   "services": {
     "items": {
       "landing-pages": {
-        "label": "Landing pages",
+        "label": "Turnkey landing page — 1–2 weeks",
         "timeline": "1–2 weeks",
         "pitch": "A fast one-pager that turns visitors into inquiries.",
         "includes": [
@@ -440,7 +440,8 @@
       "note": "Timelines are typical for a first version. Every project starts with a free call and a written estimate."
     },
     "timelineLabel": "Typical timeline",
-    "proofLabel": "See it in practice"
+    "proofLabel": "See it in practice",
+    "expressLink": "Need it faster? Landing page in 1 day for {price}"
   },
   "process": {
     "eyebrow": "Process",

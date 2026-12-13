@@ -383,7 +383,7 @@
   "services": {
     "items": {
       "landing-pages": {
-        "label": "Landingpages",
+        "label": "Landingpage schlüsselfertig – 1–2 Wochen",
         "timeline": "1–2 Wochen",
         "pitch": "Eine schnelle Landingpage, die Besucher zu Anfragen macht.",
         "includes": [
@@ -440,7 +440,8 @@
       "note": "Die Zeiträume gelten typischerweise für eine erste Version. Jedes Projekt beginnt mit einem kostenlosen Gespräch und einer schriftlichen Schätzung."
     },
     "timelineLabel": "Typische Dauer",
-    "proofLabel": "So sieht das aus"
+    "proofLabel": "So sieht das aus",
+    "expressLink": "Schneller nötig? Landingpage in 1 Tag für {price}"
   },
   "process": {
     "eyebrow": "Ablauf",

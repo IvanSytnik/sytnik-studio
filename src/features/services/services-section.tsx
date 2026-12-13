@@ -2,6 +2,8 @@ import { getTranslations } from "next-intl/server";
 import { FiArrowRight, FiArrowUpRight } from "react-icons/fi";
 
 import { Container } from "@/components/layout/container";
+import { formatEuro } from "@/features/express/express-offer";
+import { expressOffer } from "@/features/express/offer";
 import { getProjectsForService } from "@/features/projects/queries";
 import type { Project } from "@/features/projects/types";
 import { Link } from "@/i18n/routing";
@@ -18,6 +20,7 @@ import { SERVICE_IDS, type ServiceId } from "@/types/service";
 export async function ServicesSection() {
   const t = await getTranslations("services");
   const tp = await getTranslations("projects");
+  const expressPrice = await formatEuro(expressOffer.price);
 
   return (
     <section
@@ -47,6 +50,7 @@ export async function ServicesSection() {
               key={id}
               id={id}
               proofs={getProjectsForService(id).slice(0, 2)}
+              expressPrice={id === "landing-pages" ? expressPrice : undefined}
               t={t}
               tp={tp}
             />
@@ -67,18 +71,24 @@ type TP = Awaited<ReturnType<typeof getTranslations<"projects">>>;
 function ServiceRow({
   id,
   proofs,
+  expressPrice,
   t,
   tp,
 }: {
   id: ServiceId;
   proofs: Project[];
+  /** Set on the landing row only: links to the 1-day offer. */
+  expressPrice?: string;
   t: T;
   tp: TP;
 }) {
   const includes = t.raw(`items.${id}.includes`) as string[];
 
   return (
-    <li className="grid gap-4 border-t border-border py-8 lg:grid-cols-12 lg:gap-8">
+    <li
+      id={`service-${id}`}
+      className="grid scroll-mt-14 gap-4 border-t border-border py-8 lg:grid-cols-12 lg:gap-8"
+    >
       <div className="lg:col-span-4">
         <h3 className="text-xl font-semibold tracking-tight">
           {t(`items.${id}.label`)}
@@ -104,6 +114,15 @@ function ServiceRow({
             </li>
           ))}
         </ul>
+        {expressPrice && (
+          <Link
+            href="/express"
+            className="mt-4 inline-flex items-center gap-1.5 rounded-sm text-sm font-medium underline decoration-accent decoration-2 underline-offset-4 hover:decoration-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+          >
+            {t("expressLink", { price: expressPrice })}
+            <FiArrowRight aria-hidden className="h-3.5 w-3.5 shrink-0" />
+          </Link>
+        )}
       </div>
 
       {proofs.length > 0 && (
