@@ -83,6 +83,8 @@ const budgetText = (lead: Lead) =>
   lead.budget ? labels.budget[lead.budget] : null;
 const timelineText = (lead: Lead) =>
   lead.timeline ? labels.timeline[lead.timeline] : null;
+const sourceText = (lead: Lead) =>
+  lead.source ? labels.source[lead.source] : null;
 
 /** Plain-text summary for the email. */
 function summary(lead: Lead) {
@@ -95,6 +97,7 @@ function summary(lead: Lead) {
     lead.needs.length ? `Needs: ${needsText(lead)}` : null,
     lead.budget ? `Budget: ${budgetText(lead)}` : null,
     lead.timeline ? `Timeline: ${timelineText(lead)}` : null,
+    lead.source ? `Found via: ${sourceText(lead)}` : null,
     `Language: ${lead.locale}`,
     lead.message ? `\n${lead.message}` : null,
   ]
@@ -118,6 +121,7 @@ async function saveToDatabase(lead: Lead) {
         needs: lead.needs,
         budget: lead.budget,
         timeline: lead.timeline,
+        source: lead.source,
       },
       locale: lead.locale,
       source: "website",
@@ -173,6 +177,7 @@ async function sendTelegram(
     lead.needs.length ? `🧩 ${escapeHtml(needsText(lead))}` : null,
     lead.budget ? `💶 ${escapeHtml(budgetText(lead) ?? "")}` : null,
     lead.timeline ? `⏱ ${escapeHtml(timelineText(lead) ?? "")}` : null,
+    lead.source ? `🔎 ${escapeHtml(sourceText(lead) ?? "")}` : null,
     `🌐 ${lead.locale}`,
     lead.message ? `\n${escapeHtml(lead.message.slice(0, 3000))}` : null,
   ]

@@ -58,6 +58,7 @@ export function MobileContactBar({
 
   return (
     <div
+      data-cta="mobile-bar"
       aria-hidden={!visible}
       className={cn(
         "fixed inset-x-0 bottom-0 z-40 border-t border-border bg-background/90 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur transition-transform duration-300 motion-reduce:transition-none md:hidden",

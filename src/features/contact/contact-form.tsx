@@ -7,6 +7,7 @@ import {
   useState,
   type ReactNode,
 } from "react";
+import { track } from "@vercel/analytics";
 import { useLocale, useTranslations } from "next-intl";
 import { FiCheck } from "react-icons/fi";
 
@@ -18,6 +19,7 @@ import {
   BUDGETS,
   CONTACT_METHODS,
   NEEDS,
+  SOURCES,
   TIMELINES,
   type ContactMethod,
 } from "./options";
@@ -37,7 +39,18 @@ async function submitSafely(
   formData: FormData
 ): Promise<ContactState> {
   try {
-    return await submitContact(prev, formData);
+    const result = await submitContact(prev, formData);
+    if (result.status === "success") {
+      // Conversion event for Vercel Web Analytics: only the brief's chips,
+      // never the name, contact or message.
+      track("lead_submitted", {
+        needs: formData.getAll("needs").map(String).join(",") || null,
+        budget: String(formData.get("budget") ?? "") || null,
+        method: String(formData.get("method") ?? "") || null,
+        source: String(formData.get("source") ?? "") || null,
+      });
+    }
+    return result;
   } catch {
     return {
       status: "error",
@@ -51,6 +64,7 @@ async function submitSafely(
         budget: String(formData.get("budget") ?? "") || undefined,
         timeline: String(formData.get("timeline") ?? "") || undefined,
         method: String(formData.get("method") ?? "") || undefined,
+        source: String(formData.get("source") ?? "") || undefined,
       },
     };
   }
@@ -303,6 +317,28 @@ export function ContactForm() {
           />
           {error("company")}
         </div>
+
+        <fieldset className="mt-5">
+          <legend className="text-sm font-medium">
+            {t("fields.source")}
+            <span className="ml-1 font-normal text-muted-foreground">
+              {t("optional")}
+            </span>
+          </legend>
+          <div className="mt-2 flex flex-wrap gap-2">
+            {SOURCES.map((id) => (
+              <Chip
+                key={id}
+                type="radio"
+                name="source"
+                value={id}
+                defaultChecked={values.source === id}
+              >
+                {t(`options.source.${id}`)}
+              </Chip>
+            ))}
+          </div>
+        </fieldset>
       </Step>
 
       <div

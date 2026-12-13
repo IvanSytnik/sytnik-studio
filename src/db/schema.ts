@@ -20,7 +20,10 @@ export const contactSubmissions = pgTable("contact_submissions", {
   contactValue: varchar("contact_value", { length: 254 }),
   company: varchar("company", { length: 160 }),
   message: text("message").notNull(),
-  /** Brief: { needs: string[], budget?: string, timeline?: string } */
+  /**
+   * Brief: { needs: string[], budget?, timeline?, source? }.
+   * `source` is the visitor's own answer to "How did you find me?".
+   */
   estimator: jsonb("estimator"),
   locale: varchar("locale", { length: 5 }),
   source: varchar("source", { length: 64 }).default("website"),

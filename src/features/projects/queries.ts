@@ -47,6 +47,9 @@ export function getProjectStats() {
     total: all.length,
     live: all.filter((p) => p.status === "live").length,
     clientProjects: all.filter((p) => p.kind === "client").length,
+    ai: all.filter((p) =>
+      (p.services as readonly string[]).includes("ai-integrations")
+    ).length,
   } as const;
 }
 

@@ -37,6 +37,7 @@ export async function submitContact(
     budget: opt(formData, "budget"),
     timeline: opt(formData, "timeline"),
     method: str(formData, "method") || "email",
+    source: opt(formData, "source"),
   };
 
   const startedAt = Number(formData.get("startedAt"));

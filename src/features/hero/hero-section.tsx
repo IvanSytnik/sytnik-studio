@@ -31,6 +31,7 @@ export async function HeroSection() {
   return (
     <section
       data-hero
+      data-cta="hero"
       aria-labelledby="hero-heading"
       className="relative pb-10 pt-4 sm:pb-12 sm:pt-8 lg:pb-14 lg:pt-8"
     >
