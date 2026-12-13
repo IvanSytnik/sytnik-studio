@@ -6,6 +6,7 @@
  */
 export const NEEDS = [
   "landing",
+  "express",
   "website",
   "crm",
   "ai",

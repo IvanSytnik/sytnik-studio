@@ -22,6 +22,7 @@ import {
   SOURCES,
   TIMELINES,
   type ContactMethod,
+  type Need,
 } from "./options";
 import type { ContactField, ContactState } from "./schema";
 
@@ -88,7 +89,7 @@ const INPUT_TYPE: Record<
  * Chips are real checkboxes/radios styled as pills, so the form still
  * submits without JavaScript; JS adds live input hints and inline errors.
  */
-export function ContactForm() {
+export function ContactForm({ preselect }: { preselect?: Need } = {}) {
   const t = useTranslations("contact");
   const locale = useLocale();
   const [state, action, pending] = useActionState(submitSafely, initial);
@@ -98,9 +99,31 @@ export function ContactForm() {
   // restored from the echoed values after a failed submit.
   const [method, setMethod] = useState<ContactMethod>("email");
   const statusRef = useRef<HTMLDivElement>(null);
+  const formRef = useRef<HTMLFormElement>(null);
 
   // Set on mount (not during render) so server and client markup match.
   useEffect(() => setStartedAt(String(Date.now())), []);
+  useEffect(() => {
+    // Offer CTAs (`data-preselect="express"`) and links like `?service=express`
+    // tick the matching chip, so the lead arrives tagged. The chip stays a
+    // normal checkbox the visitor can untick.
+    const select = (need: string | null | undefined) => {
+      if (!need || !(NEEDS as readonly string[]).includes(need)) return;
+      const input = formRef.current?.querySelector<HTMLInputElement>(
+        `input[name="needs"][value="${need}"]`
+      );
+      if (input) input.checked = true;
+    };
+    select(new URLSearchParams(window.location.search).get("service"));
+    const onClick = (event: MouseEvent) => {
+      const el = (event.target as Element | null)?.closest?.<HTMLElement>(
+        "[data-preselect]"
+      );
+      select(el?.dataset.preselect);
+    };
+    document.addEventListener("click", onClick);
+    return () => document.removeEventListener("click", onClick);
+  }, []);
   useEffect(() => {
     if (state.status !== "idle") statusRef.current?.focus();
     if (state.status === "error" && state.values?.method) {
@@ -158,7 +181,7 @@ export function ContactForm() {
     ) : null;
 
   return (
-    <form action={action} noValidate className="space-y-10">
+    <form ref={formRef} action={action} noValidate className="space-y-10">
       <input type="hidden" name="locale" value={locale} />
       <input type="hidden" name="startedAt" value={startedAt} />
       {/* Honeypot — hidden from people and assistive tech. Deliberately
@@ -192,7 +215,9 @@ export function ContactForm() {
               type="checkbox"
               name="needs"
               value={id}
-              defaultChecked={values.needs?.includes(id)}
+              defaultChecked={
+                values.needs ? values.needs.includes(id) : id === preselect
+              }
             >
               {t(`options.needs.${id}`)}
             </Chip>

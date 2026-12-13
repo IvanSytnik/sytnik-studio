@@ -459,6 +459,7 @@
     "options": {
       "needs": {
         "landing": "Landing page",
+        "express": "Landing page in 1 day",
         "website": "Business website",
         "crm": "CRM / booking",
         "ai": "AI feature",
