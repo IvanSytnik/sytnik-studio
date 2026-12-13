@@ -35,7 +35,6 @@
     "priceLabel": "Festpreis",
     "slots": "{count, plural, one {# Slot} other {# Slots}} pro Woche",
     "cta": "Slot buchen",
-    "more": "Alle Details",
     "back": "Alle Leistungen",
     "timeline": {
       "title": "So läuft der Tag ab",

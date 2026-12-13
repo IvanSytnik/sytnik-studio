@@ -35,7 +35,6 @@
     "priceLabel": "fixed price",
     "slots": "{count, plural, one {# slot} other {# slots}} a week",
     "cta": "Book a slot",
-    "more": "Full details",
     "back": "All services",
     "timeline": {
       "title": "How the day goes",

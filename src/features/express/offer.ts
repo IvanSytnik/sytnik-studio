@@ -8,7 +8,7 @@ export const expressOffer = {
   price: 300,
   /** Extra language on top of the included one, EUR each. */
   extraLanguagePrice: 50,
-  slotsPerWeek: 4,
+  slotsPerWeek: 2,
   /** The day, in Vienna time. Keys map to express.timeline.steps.* */
   timeline: [
     { time: "10:00", key: "call" },
