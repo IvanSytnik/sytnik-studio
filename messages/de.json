@@ -22,9 +22,10 @@
     "ctaPrimary": "Projekt starten",
     "ctaSecondary": "Meine Arbeiten",
     "stats": {
-      "projects": "{count, plural, one {ausgewähltes Projekt} other {ausgewählte Projekte}}",
-      "live": "{count, plural, one {Produkt live} other {Produkte live}}",
-      "ai": "{count, plural, one {Produkt mit KI} other {Produkte mit KI}}"
+      "countries": "{count, plural, one {Land} other {Länder}} – Kunden in Österreich, Deutschland und der Ukraine",
+      "ai": "{count, plural, one {Produkt mit KI} other {Produkte mit KI}}",
+      "replyValue": "{hours} h",
+      "reply": "max. Antwortzeit auf eine Anfrage"
     },
     "orDirect": "oder direkt schreiben:"
   },

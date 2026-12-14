@@ -43,6 +43,15 @@ export const brand = {
     },
     email: "ivan.sytnik02@gmail.com",
   },
+  /**
+   * Hero proof points that don't come from the project registry. Keep them
+   * true: the labels in messages (hero.stats) name the countries, so update
+   * both together.
+   */
+  proof: {
+    clientCountries: ["AT", "DE", "UA"],
+    maxReplyHours: 24,
+  },
 } as const;
 
 export type Brand = typeof brand;

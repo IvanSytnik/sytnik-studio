@@ -1,22 +1,26 @@
 import { getTranslations } from "next-intl/server";
 
 import { getProjectStats } from "@/features/projects/queries";
+import { brand } from "@/lib/brand";
 
 /**
- * Proof points under the CTAs. Every number is computed from the project
- * registry, so the hero can never claim more than the portfolio shows.
+ * Proof points under the CTAs. The AI count is computed from the project
+ * registry, so it can never claim more than the portfolio shows; client
+ * countries and reply time come from `brand.proof`.
  *
  * Rendered as one ruled strip (a <dl>) rather than floating cards: it reads
  * as facts, not as decoration.
  */
 export async function HeroStats() {
   const t = await getTranslations("hero.stats");
-  const { total, live, ai } = getProjectStats();
+  const { ai } = getProjectStats();
+  const countries = brand.proof.clientCountries.length;
+  const hours = brand.proof.maxReplyHours;
 
   const items = [
-    { value: total, label: t("projects", { count: total }) },
-    { value: live, label: t("live", { count: live }) },
+    { value: countries, label: t("countries", { count: countries }) },
     { value: ai, label: t("ai", { count: ai }) },
+    { value: t("replyValue", { hours }), label: t("reply") },
   ];
 
   return (
@@ -29,7 +33,7 @@ export async function HeroStats() {
           <dt className="order-2 text-xs leading-snug text-muted-foreground sm:text-sm">
             {item.label}
           </dt>
-          <dd className="order-1 text-3xl font-semibold tabular-nums tracking-tight sm:text-4xl">
+          <dd className="order-1 whitespace-nowrap text-3xl font-semibold tabular-nums tracking-tight sm:text-4xl">
             {item.value}
           </dd>
         </div>

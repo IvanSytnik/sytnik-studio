@@ -22,9 +22,10 @@
     "ctaPrimary": "Начать проект",
     "ctaSecondary": "Мои работы",
     "stats": {
-      "projects": "{count, plural, one {избранный проект} few {избранных проекта} many {избранных проектов} other {избранного проекта}}",
-      "live": "{count, plural, one {продукт онлайн} few {продукта онлайн} many {продуктов онлайн} other {продукта онлайн}}",
-      "ai": "{count, plural, one {продукт с AI} few {продукта с AI} many {продуктов с AI} other {продукта с AI}}"
+      "countries": "{count, plural, one {страна} few {страны} many {стран} other {страны}} — клиенты в Австрии, Германии и Украине",
+      "ai": "{count, plural, one {продукт с AI} few {продукта с AI} many {продуктов с AI} other {продукта с AI}}",
+      "replyValue": "{hours} ч",
+      "reply": "максимум до ответа на заявку"
     },
     "orDirect": "или напишите напрямую:"
   },
