@@ -31,7 +31,7 @@
   "express": {
     "eyebrow": "Express format",
     "title": "Landing page in 1 day",
-    "lead": "A short call in the morning, a working page on your own domain by the evening. Fixed scope, fixed price — for when you need inquiries this week, not next month.",
+    "lead": "A short call in the morning, a working page online by the evening. Fixed scope, fixed price — for when you need inquiries this week, not next month.",
     "priceLabel": "fixed price",
     "slots": "{count, plural, one {# slot} other {# slots}} a week",
     "cta": "Book a slot",
@@ -53,8 +53,8 @@
           "text": "One round of changes, made the same day."
         },
         "live": {
-          "title": "Live on your domain",
-          "text": "Form, analytics and SEO are set up — the page starts collecting inquiries."
+          "title": "Site live",
+          "text": "Form, analytics and SEO are set up — the page starts collecting inquiries. Your domain is connected as soon as I have DNS access (usually the same day)."
         }
       }
     },
@@ -67,7 +67,7 @@
         "form": "Contact form to your email and Telegram",
         "seo": "Basic SEO and a link-preview (OG) image",
         "analytics": "Analytics",
-        "deploy": "Deployment on your domain",
+        "deploy": "Hosting, connected to your domain",
         "edits": "One round of edits the same day"
       }
     },
@@ -97,7 +97,7 @@
       "items": {
         "late": {
           "q": "What if it isn't finished in one day?",
-          "a": "If the page isn't live by the end of the day through my fault, I finish it the next working day at no extra cost. That's why materials and domain access are needed before we start."
+          "a": "If the page isn't live by the end of the day through my fault, I finish it the next working day at no extra cost. That's why materials are needed before we start. Your domain is connected as soon as I have DNS access, usually the same day; DNS timing is outside my control and outside this guarantee."
         },
         "extend": {
           "q": "Can the page be extended later?",
@@ -109,16 +109,16 @@
         },
         "payment": {
           "q": "How does payment work?",
-          "a": "50% upfront books the slot; the other 50% is due on launch day, once the page is live on your domain. I invoice in EUR as a registered sole proprietor."
+          "a": "50% upfront books the slot; the other 50% is due on launch day, once the page is live. I invoice in EUR as a registered sole proprietor."
         }
       }
     },
     "meta": {
       "title": "Landing page in 1 day — {price} fixed price",
-      "description": "Express landing page: a 30-minute call at 10:00, live on your domain by 19:00. One page with up to 6 sections, a contact form to email and Telegram, SEO and analytics. Fixed price {price}.",
+      "description": "Express landing page: a 30-minute call at 10:00, live by 19:00. One page with up to 6 sections, a contact form to email and Telegram, SEO and analytics. Fixed price {price}.",
       "ogEyebrow": "Express landing page · {price}",
       "ogTitle": "Landing page in 1 day",
-      "ogDescription": "Call at 10:00 → live on your domain at 19:00. Fixed scope, fixed price."
+      "ogDescription": "Call at 10:00 → live at 19:00. Fixed scope, fixed price."
     }
   },
   "theme": {

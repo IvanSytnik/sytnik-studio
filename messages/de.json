@@ -31,7 +31,7 @@
   "express": {
     "eyebrow": "Express-Format",
     "title": "Landingpage in 1 Tag",
-    "lead": "Morgens ein kurzer Call, abends eine fertige Seite auf Ihrer eigenen Domain. Fester Umfang, Festpreis – für alle, die Anfragen schon diese Woche brauchen, nicht erst nächsten Monat.",
+    "lead": "Morgens ein kurzer Call, abends eine fertige Seite online. Fester Umfang, Festpreis – für alle, die Anfragen schon diese Woche brauchen, nicht erst nächsten Monat.",
     "priceLabel": "Festpreis",
     "slots": "{count, plural, one {# Slot} other {# Slots}} pro Woche",
     "cta": "Slot buchen",
@@ -53,8 +53,8 @@
           "text": "Eine Korrekturrunde, noch am selben Tag umgesetzt."
         },
         "live": {
-          "title": "Live auf Ihrer Domain",
-          "text": "Formular, Analytics und SEO sind eingerichtet – die Seite sammelt Anfragen."
+          "title": "Seite online",
+          "text": "Formular, Analytics und SEO sind eingerichtet – die Seite sammelt Anfragen. Ihre Domain schalte ich auf, sobald ich DNS-Zugang habe (meist am selben Tag)."
         }
       }
     },
@@ -67,7 +67,7 @@
         "form": "Kontaktformular an E-Mail und Telegram",
         "seo": "SEO-Grundlagen und Vorschaubild für geteilte Links (OG)",
         "analytics": "Analytics",
-        "deploy": "Deployment auf Ihrer Domain",
+        "deploy": "Hosting und Anbindung Ihrer Domain",
         "edits": "Eine Korrekturrunde am selben Tag"
       }
     },
@@ -97,7 +97,7 @@
       "items": {
         "late": {
           "q": "Was, wenn die Seite nicht an einem Tag fertig wird?",
-          "a": "Ist die Seite durch mein Verschulden am Ende des Tages nicht live, stelle ich sie am nächsten Werktag ohne Aufpreis fertig. Deshalb brauche ich Unterlagen und Domain-Zugang vor dem Start."
+          "a": "Ist die Seite durch mein Verschulden am Ende des Tages nicht online, stelle ich sie am nächsten Werktag ohne Aufpreis fertig. Deshalb brauche ich die Unterlagen vor dem Start. Ihre Domain schalte ich auf, sobald ich DNS-Zugang habe, meist am selben Tag; die DNS-Umstellung liegt nicht in meiner Hand und fällt nicht unter diese Garantie."
         },
         "extend": {
           "q": "Lässt sich die Seite später erweitern?",
@@ -109,16 +109,16 @@
         },
         "payment": {
           "q": "Wie läuft die Bezahlung?",
-          "a": "50 % Anzahlung sichern den Slot, die restlichen 50 % sind am Launch-Tag fällig, sobald die Seite auf Ihrer Domain live ist. Ich stelle als registrierter Einzelunternehmer Rechnungen in EUR."
+          "a": "50 % Anzahlung sichern den Slot, die restlichen 50 % sind am Launch-Tag fällig, sobald die Seite online ist. Ich stelle als registrierter Einzelunternehmer Rechnungen in EUR."
         }
       }
     },
     "meta": {
       "title": "Landingpage in 1 Tag – {price} Festpreis",
-      "description": "Express-Landingpage: Call um 10:00, um 19:00 live auf Ihrer Domain. Eine Seite mit bis zu 6 Abschnitten, Kontaktformular an E-Mail und Telegram, SEO und Analytics. Festpreis {price}.",
+      "description": "Express-Landingpage: Call um 10:00, um 19:00 online. Eine Seite mit bis zu 6 Abschnitten, Kontaktformular an E-Mail und Telegram, SEO und Analytics. Festpreis {price}.",
       "ogEyebrow": "Express-Landingpage · {price}",
       "ogTitle": "Landingpage in 1 Tag",
-      "ogDescription": "Call um 10:00 → um 19:00 live auf Ihrer Domain. Fester Umfang, Festpreis."
+      "ogDescription": "Call um 10:00 → um 19:00 online. Fester Umfang, Festpreis."
     }
   },
   "theme": {
