@@ -48,7 +48,7 @@
     "sections": "Bereiche",
     "impressum": "Impressum",
     "privacy": "Datenschutz",
-    "basedIn": "Remote, Europa (MEZ). Kunden in Europa und den USA.",
+    "basedIn": "Remote, Europa (MEZ). Kunden in Europa.",
     "contact": "Kontakt",
     "profiles": "Profile"
   },
@@ -239,7 +239,7 @@
   "about": {
     "eyebrow": "Über mich",
     "title": "Ein Entwickler, mit dem Sie direkt sprechen",
-    "bio": "Ich bin Ivan, Full-Stack-Entwickler und arbeite remote aus Europa. Seit 2024 baue ich Websites, Buchungssysteme und KI-Funktionen – für Kundinnen und Kunden und als eigene Produkte – von der Datenbank über die Oberfläche bis zum Deployment. Ich arbeite mit Kunden in Europa und Übersee.",
+    "bio": "Ich bin Ivan, Full-Stack-Entwickler und arbeite remote aus Europa. Seit 2024 baue ich Websites, Buchungssysteme und KI-Funktionen – für Kundinnen und Kunden und als eigene Produkte – von der Datenbank über die Oberfläche bis zum Deployment. Ich arbeite mit Kunden in Österreich, Deutschland und der Ukraine.",
     "portraitAlt": "Ivan Sytnik",
     "facts": {
       "location": {
@@ -256,7 +256,7 @@
       },
       "clients": {
         "label": "Kunden",
-        "value": "Europa und USA"
+        "value": "Europa: Österreich, Deutschland, Ukraine"
       }
     },
     "reasonsTitle": "Warum mit mir arbeiten",
@@ -534,7 +534,7 @@
     "description": "Unabhängiger Full-Stack-Entwickler, remote in ganz Europa. Ich konzipiere und entwickle Websites, Buchungssysteme, CRMs und KI-Funktionen – alles aus einer Hand, in bis zu vier Sprachen.",
     "ogEyebrow": "Unabhängiges Web-Studio",
     "ogTitle": "Websites, Buchungssysteme und KI-Funktionen – alles aus einer Hand",
-    "ogDescription": "Next.js, TypeScript und KI-Integrationen für Unternehmen in Europa und den USA.",
+    "ogDescription": "Next.js, TypeScript und KI-Integrationen für Unternehmen in Europa.",
     "ogFooter": "Remote · Europa · sytnik-studio.com"
   },
   "notFound": {

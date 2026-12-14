@@ -48,7 +48,7 @@
     "sections": "Sections",
     "impressum": "Legal notice",
     "privacy": "Privacy",
-    "basedIn": "Remote, Europe (CET). Working with clients in Europe and the US.",
+    "basedIn": "Remote, Europe (CET). Working with clients in Europe.",
     "contact": "Contact",
     "profiles": "Profiles"
   },
@@ -239,7 +239,7 @@
   "about": {
     "eyebrow": "About",
     "title": "A developer you can talk to directly",
-    "bio": "I'm Ivan, a full-stack developer working remotely from Europe. Since 2024 I've been building websites, booking systems and AI features — for clients and as products of my own — from the database to the interface and deployment. I work with clients in Europe and overseas.",
+    "bio": "I'm Ivan, a full-stack developer working remotely from Europe. Since 2024 I've been building websites, booking systems and AI features — for clients and as products of my own — from the database to the interface and deployment. I work with clients in Austria, Germany and Ukraine.",
     "portraitAlt": "Ivan Sytnik",
     "facts": {
       "location": {
@@ -256,7 +256,7 @@
       },
       "clients": {
         "label": "Clients",
-        "value": "Europe and the US"
+        "value": "Europe: Austria, Germany, Ukraine"
       }
     },
     "reasonsTitle": "Why work with me",
@@ -534,7 +534,7 @@
     "description": "Independent full-stack developer working remotely across Europe. I design and build websites, booking systems, CRMs and AI features — end to end, in up to four languages.",
     "ogEyebrow": "Independent web studio",
     "ogTitle": "Websites, booking systems and AI features — built end to end",
-    "ogDescription": "Next.js, TypeScript and AI integrations for businesses in Europe and the US.",
+    "ogDescription": "Next.js, TypeScript and AI integrations for businesses in Europe.",
     "ogFooter": "Remote · Europe · sytnik-studio.com"
   },
   "notFound": {
