@@ -5,9 +5,13 @@ import { Container } from "@/components/layout/container";
 import { QuickContact } from "@/components/contact/quick-contact";
 import { brand } from "@/lib/brand";
 import { ContactForm } from "./contact-form";
+import type { Need } from "./options";
 
-/** Last section on the landing page: one clear way to get in touch. */
-export async function ContactSection() {
+/**
+ * Last section on the landing page: one clear way to get in touch.
+ * `preselect` ticks a need in the brief up front (e.g. on /express).
+ */
+export async function ContactSection({ preselect }: { preselect?: Need } = {}) {
   const t = await getTranslations("contact");
 
   return (
@@ -53,7 +57,7 @@ export async function ContactSection() {
         </header>
 
         <div className="lg:col-span-7">
-          <ContactForm />
+          <ContactForm preselect={preselect} />
         </div>
       </Container>
     </section>

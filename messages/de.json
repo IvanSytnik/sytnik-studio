@@ -29,6 +29,99 @@
     },
     "orDirect": "oder direkt schreiben:"
   },
+  "express": {
+    "eyebrow": "Express-Format",
+    "title": "Landingpage in 1 Tag",
+    "lead": "Morgens ein kurzer Call, abends eine fertige Seite online. Fester Umfang, Festpreis – für alle, die Anfragen schon diese Woche brauchen, nicht erst nächsten Monat.",
+    "priceLabel": "Festpreis",
+    "slots": "{count, plural, one {# Slot} other {# Slots}} pro Woche",
+    "cta": "Slot buchen",
+    "back": "Alle Leistungen",
+    "timeline": {
+      "title": "So läuft der Tag ab",
+      "timezone": "Uhrzeiten nach Wiener Zeit (MEZ).",
+      "steps": {
+        "call": {
+          "title": "Kick-off-Call · 30 Min.",
+          "text": "Wir klären Ziel, Abschnitte und Stil. Sie schicken die Unterlagen."
+        },
+        "preview": {
+          "title": "Vorschau-Link",
+          "text": "Sie sehen die erste Version unter einem privaten Link – auf Handy und Desktop."
+        },
+        "edits": {
+          "title": "Ihre Änderungen",
+          "text": "Eine Korrekturrunde, noch am selben Tag umgesetzt."
+        },
+        "live": {
+          "title": "Seite online",
+          "text": "Formular, Analytics und SEO sind eingerichtet – die Seite sammelt Anfragen. Ihre Domain schalte ich auf, sobald ich DNS-Zugang habe (meist am selben Tag)."
+        }
+      }
+    },
+    "included": {
+      "title": "Inklusive",
+      "items": {
+        "page": "Eine Seite mit bis zu 6 Abschnitten",
+        "language": "Eine Sprache",
+        "mobile": "Mobile-first-Layout",
+        "form": "Kontaktformular an E-Mail und Telegram",
+        "seo": "SEO-Grundlagen und Vorschaubild für geteilte Links (OG)",
+        "analytics": "Analytics",
+        "deploy": "Hosting und Anbindung Ihrer Domain",
+        "edits": "Eine Korrekturrunde am selben Tag"
+      }
+    },
+    "needed": {
+      "title": "Was ich vor dem Start brauche",
+      "items": {
+        "prepayment": "50 % Anzahlung – sie sichert Ihren Slot",
+        "logo": "Ihr Logo",
+        "texts": "Texte oder Stichpunkte je Abschnitt",
+        "photos": "Fotos – oder ich wähle Stock- bzw. KI-Bilder aus",
+        "domain": "Zugang zu Ihrer Domain (DNS)"
+      }
+    },
+    "excluded": {
+      "title": "Nicht inklusive",
+      "items": {
+        "design": "Individuelles Design von Grund auf",
+        "copywriting": "Texterstellung von Grund auf",
+        "languages": "Weitere Sprachen (je +{price})",
+        "cms": "CMS zum Selbstbearbeiten",
+        "booking": "Online-Buchung oder Zahlungen"
+      },
+      "regular": "Brauchen Sie etwas davon? Dann passt die <link>Landingpage schlüsselfertig – 1–2 Wochen</link>."
+    },
+    "faq": {
+      "title": "Fragen zum 1-Tages-Format",
+      "items": {
+        "late": {
+          "q": "Was, wenn die Seite nicht an einem Tag fertig wird?",
+          "a": "Ist die Seite durch mein Verschulden am Ende des Tages nicht online, stelle ich sie am nächsten Werktag ohne Aufpreis fertig. Deshalb brauche ich die Unterlagen vor dem Start. Ihre Domain schalte ich auf, sobald ich DNS-Zugang habe, meist am selben Tag; die DNS-Umstellung liegt nicht in meiner Hand und fällt nicht unter diese Garantie."
+        },
+        "extend": {
+          "q": "Lässt sich die Seite später erweitern?",
+          "a": "Ja. Es ist normaler Code, keine Baukasten-Vorlage: Sprachen, Abschnitte, ein CMS oder Buchungen lassen sich später ergänzen. Erweiterungen kalkuliere ich separat, jede weitere Sprache kostet {price}."
+        },
+        "ownership": {
+          "q": "Wem gehören Code und Domain?",
+          "a": "Ihnen. Die Domain bleibt auf Sie registriert, die Seite läuft in Ihrem Account, und Sie erhalten den vollständigen Quellcode und alle Zugänge."
+        },
+        "payment": {
+          "q": "Wie läuft die Bezahlung?",
+          "a": "50 % Anzahlung sichern den Slot, die restlichen 50 % sind am Launch-Tag fällig, sobald die Seite online ist. Ich stelle als registrierter Einzelunternehmer Rechnungen in EUR."
+        }
+      }
+    },
+    "meta": {
+      "title": "Landingpage in 1 Tag – {price} Festpreis",
+      "description": "Express-Landingpage: Call um 10:00, um 19:00 online. Eine Seite mit bis zu 6 Abschnitten, Kontaktformular an E-Mail und Telegram, SEO und Analytics. Festpreis {price}.",
+      "ogEyebrow": "Express-Landingpage · {price}",
+      "ogTitle": "Landingpage in 1 Tag",
+      "ogDescription": "Call um 10:00 → um 19:00 online. Fester Umfang, Festpreis."
+    }
+  },
   "theme": {
     "label": "Theme",
     "light": "Hell",
@@ -290,7 +383,7 @@
   "services": {
     "items": {
       "landing-pages": {
-        "label": "Landingpages",
+        "label": "Landingpage schlüsselfertig – 1–2 Wochen",
         "timeline": "1–2 Wochen",
         "pitch": "Eine schnelle Landingpage, die Besucher zu Anfragen macht.",
         "includes": [
@@ -347,7 +440,8 @@
       "note": "Die Zeiträume gelten typischerweise für eine erste Version. Jedes Projekt beginnt mit einem kostenlosen Gespräch und einer schriftlichen Schätzung."
     },
     "timelineLabel": "Typische Dauer",
-    "proofLabel": "So sieht das aus"
+    "proofLabel": "So sieht das aus",
+    "expressLink": "Schneller nötig? Landingpage in 1 Tag für {price}"
   },
   "process": {
     "eyebrow": "Ablauf",
@@ -460,6 +554,7 @@
     "options": {
       "needs": {
         "landing": "Landingpage",
+        "express": "Landingpage in 1 Tag",
         "website": "Unternehmenswebsite",
         "crm": "CRM / Buchung",
         "ai": "KI-Funktion",

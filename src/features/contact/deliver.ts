@@ -128,11 +128,16 @@ async function saveToDatabase(lead: Lead) {
     });
 }
 
+/** Leads from the "Landing page in 1 day" offer, so they stand out in both inboxes. */
+const isExpressLead = (lead: Pick<Lead, "needs">) =>
+  lead.needs.includes("express");
+
 function leadSubject(lead: Lead) {
   const { display } = contactLink(lead.method, lead.contact);
   const what = lead.needs.length ? needsText(lead) : "Inquiry";
   const time = new Date().toISOString().slice(11, 16);
-  return `[Lead] ${what} · ${lead.name} (${display}) · ${lead.locale.toUpperCase()} · ${time} UTC`;
+  const tag = isExpressLead(lead) ? "[Lead · Express]" : "[Lead]";
+  return `${tag} ${what} · ${lead.name} (${display}) · ${lead.locale.toUpperCase()} · ${time} UTC`;
 }
 
 async function sendEmail(
@@ -171,7 +176,9 @@ async function sendTelegram(
       : escapeHtml(display);
 
   const text = [
-    "<b>New inquiry</b>",
+    isExpressLead(lead)
+      ? "<b>⚡ New inquiry · Express landing</b>"
+      : "<b>New inquiry</b>",
     `👤 ${escapeHtml(lead.name)}${lead.company ? ` · ${escapeHtml(lead.company)}` : ""}`,
     `💬 ${METHOD_LABEL[lead.method]}: ${contactLine}`,
     lead.needs.length ? `🧩 ${escapeHtml(needsText(lead))}` : null,
