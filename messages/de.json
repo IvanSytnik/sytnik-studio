@@ -190,8 +190,8 @@
     "items": {
       "restaurant-crm": {
         "title": "Restaurant-CRM & Buchungsplattform",
-        "summary": "Reservierungen, Live-Tischplan, Speisekarte und Website in einem System – jetzt im Launch beim Kalina Café in Graz.",
-        "result": "Im Launch beim Kalina Café in Graz und ersetzt dort eine kostenpflichtige Buchungsplattform. Die Live-Demo zeigt dasselbe Produkt mit erfundenen Daten.",
+        "summary": "Reservierungen, Live-Tischplan, Speisekarte und Website in einem System – im Einsatz in einem Café in Graz.",
+        "result": "Im Einsatz in einem Café in Graz und ersetzt dort eine kostenpflichtige Buchungsplattform. Die Live-Demo zeigt dasselbe Produkt mit erfundenen Daten.",
         "role": "Alleiniger Entwickler und Product Owner",
         "context": "Ein kleines Restaurant mit fünf Tischen brauchte Online-Reservierungen, eine selbst pflegbare Speisekarte und einen Ort für die Gästeverwaltung – ohne monatliche SaaS-Gebühr und ohne Gästedaten an Dritte weiterzugeben.",
         "problem": "Das Restaurant zahlte monatlich für ein fremdes Buchungstool, das nicht zu den eigenen Abläufen passte, und die Gästedaten lagen auf der Plattform eines Anbieters.",
