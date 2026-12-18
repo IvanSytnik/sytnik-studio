@@ -247,7 +247,9 @@ export const projects = [
       "Cloudflare Pages",
     ],
     services: ["ai-integrations"],
-    media: { gallery: [] },
+    // Compact cards don't show covers; this one is used once ShopSmart gets
+    // a case study (flagship tier).
+    media: { cover: "/projects/shopsmart-ai/cover.webp", gallery: [] },
   },
   {
     slug: "gencluster",
