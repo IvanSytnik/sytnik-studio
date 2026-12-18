@@ -159,8 +159,8 @@
     "items": {
       "restaurant-crm": {
         "title": "Restaurant CRM & Booking Platform",
-        "summary": "Bookings, live floor plan, menu and website in one system — now launching at Kalina Café in Graz.",
-        "result": "Launching at Kalina Café in Graz, replacing a paid booking platform. The live demo runs the same product with invented data.",
+        "summary": "Bookings, live floor plan, menu and website in one system — running in a café in Graz.",
+        "result": "Running in a café in Graz, replacing a paid booking platform. The live demo runs the same product with invented data.",
         "role": "Sole developer and product owner",
         "context": "A small restaurant with five tables needed online reservations, a menu it could edit itself and one place to manage guests — without a monthly SaaS fee and without handing guest data to a third party.",
         "problem": "The restaurant paid a monthly fee for a third-party booking tool that didn't fit how it actually worked, and its guest data lived on someone else's platform.",
